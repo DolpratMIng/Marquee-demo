@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Only thing Tailwind can't do: custom keyframes for the marquee scroll */
+@keyframes scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-33.333%); }
+}
